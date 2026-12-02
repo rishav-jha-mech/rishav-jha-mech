@@ -11,7 +11,9 @@
 
 </div>
 
+<img width="100%" height="100%" alt="batcave-showcase-light" src="https://github.com/user-attachments/assets/806e32ca-7823-4e47-811f-f483e7b8f4d4" />
 
+**[Step inside →](https://playground.rishavjha.com)** 
 
 ## 💫 About Me
 
